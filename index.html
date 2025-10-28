@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+              keyframes: {
+        scaleLoop: {
+          '0%, 100%': { transform: 'scale(1)' },
+          '50%': { transform: 'scale(0.9)' }, // nhỏ xuống 90%
+        },
+      },
+      animation: {
+        scaleLoop: 'scaleLoop 1.5s ease-in-out infinite', // chạy liên tục
+      },
+            maxWidth: { 'app': '430px' },
+          },
+          fontFamily: {
+            // Use the requested system/emoji-safe sans stack
+            sans: [
+              'ui-sans-serif',
+              'system-ui',
+              'sans-serif',
+              'Apple Color Emoji',
+              'Segoe UI Emoji',
+              'Segoe UI Symbol',
+              'Noto Color Emoji',
+              
+            ],
+              pacifico: ['Pacifico', 'serif'],
+          }
+        }
+      }
+    </script>
+    <title>Fashion Store</title>
+  </head>
+  <body class="bg-white font-sans">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
